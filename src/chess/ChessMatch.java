@@ -44,6 +44,9 @@ public class ChessMatch {
 		if (!board.thereIsAPiece(position)) { 
 			throw new ChessException("There is no piece os source position ");
 		}
+		if (!board.piece(position).isThereAnyPossibleMOve()) {
+			throw new ChessException("There is no possible moves for the chosen piece");  
+		}
 		
 	}
 	
