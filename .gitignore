@@ -25,3 +25,6 @@ replay_pid*
 
 bin/
 .DS_Store
+
+# Eclipse
+.settings/
